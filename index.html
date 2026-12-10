@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyen Minh Thang — Backend Developer CV</title>
+  <meta
+    name="description"
+    content="Curriculum Vitae of Nguyen Minh Thang — Backend Developer (Intern / Fresher) specializing in Node.js Microservices, PostgreSQL, Redis, Docker, and Automated Testing."
+  />
+  <meta property="og:title" content="Nguyen Minh Thang — Backend Developer CV" />
+  <meta
+    property="og:description"
+    content="Backend Developer (Intern / Fresher) · Node.js, TypeScript, Python, PostgreSQL, Redis, Docker & Automated Testing."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://thangvn0987.github.io/" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8FAFC' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='700'%3ENT%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Floating Top Toolbar (Hidden on Print) -->
+  <header class="toolbar no-print" role="banner">
+    <div class="toolbar-inner">
+      <div class="toolbar-brand">
+        <span class="brand-mono">thangvn0987.github.io</span>
+      </div>
+
+      <div class="toolbar-actions">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button
+            type="button"
+            class="lang-btn active"
+            data-lang="en"
+            aria-pressed="true"
+          >
+            EN
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang="vi"
+            aria-pressed="false"
+          >
+            VI
+          </button>
+        </div>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="Toggle dark mode"
+          data-i18n-title="themeToggleTitle"
+          title="Toggle Light / Dark Mode"
+        >
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="print-btn" class="primary-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span data-i18n="downloadPdf">Download PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main CV Document Sheet -->
+  <main class="page-wrapper" id="cv-content">
+    <article class="cv-sheet">
+      <!-- Header / Profile -->
+      <section class="cv-header">
+        <div class="header-main">
+          <div class="name-block">
+            <h1 class="full-name" data-i18n="fullName">Nguyen Minh Thang</h1>
+            <p class="role-title" data-i18n="roleTitle">Backend Developer (Intern / Fresher)</p>
+          </div>
+          <div class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="availabilityBadge">Available for Intern &amp; Fresher Roles</span>
+          </div>
+        </div>
+
+        <ul class="contact-grid" aria-label="Contact Information">
+          <li class="contact-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <a href="mailto:nguyenminhthangvn0987@gmail.com">nguyenminhthangvn0987@gmail.com</a>
+            <button
+              type="button"
+              class="copy-chip no-print"
+              data-copy="nguyenminhthangvn0987@gmail.com"
+              aria-label="Copy email address"
+              data-i18n-title="copyEmailTitle"
+              title="Copy email"
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+            </button>
+          </li>
+
+          <li class="contact-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <a href="tel:+84912494290">0912 494 290</a>
+            <button
+              type="button"
+              class="copy-chip no-print"
+              data-copy="0912494290"
+              aria-label="Copy phone number"
+              data-i18n-title="copyPhoneTitle"
+              title="Copy phone number"
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+            </button>
+          </li>
+
+          <li class="contact-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+            </svg>
+            <a href="https://github.com/thangvn0987" target="_blank" rel="noopener noreferrer">github.com/thangvn0987</a>
+          </li>
+
+          <li class="contact-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span data-i18n="location">Ho Chi Minh City, Vietnam</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Professional Summary -->
+      <section class="cv-section" aria-labelledby="heading-summary">
+        <h2 id="heading-summary" class="section-heading" data-i18n="summaryHeading">Profile</h2>
+        <p class="summary-text" data-i18n="summaryBody"></p>
+      </section>
+
+      <!-- Technical Skills -->
+      <section class="cv-section" aria-labelledby="heading-skills">
+        <h2 id="heading-skills" class="section-heading" data-i18n="skillsHeading">Technical Skills</h2>
+        <div class="skills-grid" id="skills-container"></div>
+      </section>
+
+      <!-- Featured Projects -->
+      <section class="cv-section" aria-labelledby="heading-projects">
+        <h2 id="heading-projects" class="section-heading" data-i18n="projectsHeading">Featured Projects</h2>
+        <div class="projects-list" id="projects-container"></div>
+      </section>
+
+      <!-- Education -->
+      <section class="cv-section education-section" aria-labelledby="heading-education">
+        <h2 id="heading-education" class="section-heading" data-i18n="educationHeading">Education</h2>
+        <div class="education-card">
+          <div class="edu-primary">
+            <h3 class="edu-school" data-i18n="eduSchool">University of Transport Ho Chi Minh City (UTH)</h3>
+            <p class="edu-location" data-i18n="eduLocation">Ho Chi Minh City, Vietnam</p>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <!-- Subtle Screen-Only Footer -->
+    <footer class="site-footer no-print">
+      <span data-i18n="footerNote">Built for recruiters · Print-ready A4 layout</span>
+      <button type="button" id="share-link-btn" class="text-link-btn">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+        </svg>
+        <span data-i18n="copyCvLink">Copy CV Link</span>
+      </button>
+    </footer>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast no-print" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
