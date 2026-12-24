@@ -11,6 +11,7 @@ const CV_DATA = {
     sidebarAria: "Profile and Technical Skills",
     contactHeading: "Contact Information",
     downloadPdf: "Download PDF",
+    pdfFile: "Nguyen-Minh-Thang-CV-Backend-EN.pdf",
     fullName: "Nguyen Minh Thang",
     roleTitle: "Backend Developer (Intern / Fresher)",
     location: "Ho Chi Minh City, Vietnam",
@@ -123,6 +124,7 @@ const CV_DATA = {
     sidebarAria: "Thông tin cá nhân và Kỹ năng kỹ thuật",
     contactHeading: "Thông tin liên hệ",
     downloadPdf: "Tải PDF",
+    pdfFile: "Nguyen-Minh-Thang-CV-Backend-VI.pdf",
     fullName: "Nguyễn Minh Thắng",
     roleTitle: "Backend Developer (Intern / Fresher)",
     location: "TP. Hồ Chí Minh, Việt Nam",
@@ -556,7 +558,17 @@ function init() {
 
   const printBtn = document.getElementById("print-btn");
   printBtn?.addEventListener("click", () => {
-    window.print();
+    const file = (CV_DATA[currentLang] || CV_DATA.en).pdfFile;
+    if (file) {
+      const link = document.createElement("a");
+      link.href = `./${file}`;
+      link.download = file;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    } else {
+      window.print();
+    }
   });
 
   document.querySelectorAll(".copy-chip").forEach((btn) => {
