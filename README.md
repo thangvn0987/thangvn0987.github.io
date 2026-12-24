@@ -1,15 +1,16 @@
 # Nguyen Minh Thang — Online CV
 
-Live CV: **https://thangvn0987.github.io**
+Live CV: **https://thangvn0987.github.io/**
 
 ## Features
-- **TopCV-Inspired 2-Column Layout:** Asymmetric olive & deep forest sidebar with circular avatar, skill progress bars, and clean right content column with icon badges.
-- **Bilingual (EN / VI):** Defaults to English on load, with instant toggle to Vietnamese (`?lang=vi` supported).
-- **Light / Dark Mode:** Minimalist light surface by default with dark mode support.
-- **Print-ready A4 PDF Export:** Click **Download PDF** to print or save a cleanly formatted 2-column A4 PDF directly from the browser.
+- **TopCV-Inspired 2-Column Layout:** Asymmetric olive & deep forest sidebar (`#485f32` / `#2a3920`) with circular portrait avatar, skill progress bars, and clean right content column with icon badges.
+- **Bilingual (EN / VI):** Defaults to English on load, with instant toggle to Vietnamese (`?lang=vi` URL synced automatically).
+- **Light / Dark Mode:** Minimalist light surface by default with WCAG-compliant dark mode and zero reload flash.
+- **Print-Ready Single-Page A4 PDF Export:** Click **Download PDF** to print or save a cleanly formatted 2-column A4 PDF with clickable GitHub links preserved.
+- **Zero-CLS / SEO-Friendly Static Site:** Full default English content is pre-rendered in `index.html` with zero external runtime dependencies.
 
-## Adding Your Portrait Photo
-Place a square portrait photo named `avatar.jpg` in the repository root and push to `main` — it will automatically replace the `NT` monogram inside the circular avatar frame.
+## Portrait Photo
+A sample portrait photo (`avatar.jpg`) is included in the repository root. Replace `avatar.jpg` with your own square portrait photo and push to `main` to update it (if the file is missing, the CV automatically falls back to an `NT` monogram).
 
 ## Updating Content
-All English and Vietnamese CV content lives in the `CV_DATA` object inside `script.js`. Edit `script.js` and push to `main` to automatically update the live site.
+All English and Vietnamese CV strings live in `CV_DATA` inside `script.js` (and default English markup is pre-rendered in `index.html`). Update both and push to `main` to publish changes via GitHub Pages.

@@ -3,23 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#485f32" />
   <title>Nguyen Minh Thang — Backend Developer CV</title>
   <meta
     name="description"
-    content="Curriculum Vitae of Nguyen Minh Thang — Backend Developer (Intern / Fresher) specializing in Node.js Microservices, PostgreSQL, Redis, Docker, and Automated Testing."
+    content="Curriculum Vitae of Nguyen Minh Thang — Backend Developer (Intern / Fresher) experienced in Node.js, Express, Python, PostgreSQL, Redis, Docker, and Automated Testing."
   />
+  <link rel="canonical" href="https://thangvn0987.github.io/" />
   <meta property="og:title" content="Nguyen Minh Thang — Backend Developer CV" />
   <meta
     property="og:description"
-    content="Backend Developer (Intern / Fresher) · Node.js, TypeScript, Python, PostgreSQL, Redis, Docker & Automated Testing."
+    content="Backend Developer (Intern / Fresher) · Node.js, Express, Python, PostgreSQL, Redis, Docker &amp; Automated Testing."
   />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thangvn0987.github.io/" />
+  <meta property="og:image" content="https://thangvn0987.github.io/avatar.jpg" />
+  <meta name="twitter:card" content="summary" />
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232C3E32'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8FAFC' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='700'%3ENT%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232A3920'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8FAFC' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='700'%3ENT%3C/text%3E%3C/svg%3E"
   />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("cv-theme");
+        if (t === "dark" || t === "light") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -37,11 +52,18 @@
       </div>
 
       <div class="toolbar-actions">
-        <div class="lang-switch" role="group" aria-label="Language switch">
+        <div
+          class="lang-switch"
+          role="group"
+          aria-label="Language switch"
+          data-i18n-aria-label="langSwitchAria"
+        >
           <button
             type="button"
             class="lang-btn active"
             data-lang="en"
+            lang="en"
+            aria-label="English"
             aria-pressed="true"
           >
             EN
@@ -50,6 +72,8 @@
             type="button"
             class="lang-btn"
             data-lang="vi"
+            lang="vi"
+            aria-label="Tiếng Việt"
             aria-pressed="false"
           >
             VI
@@ -60,9 +84,9 @@
           type="button"
           id="theme-toggle"
           class="icon-btn"
-          aria-label="Toggle dark mode"
-          data-i18n-title="themeToggleTitle"
-          title="Toggle Light / Dark Mode"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+          title="Switch to dark mode"
         >
           <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
@@ -96,13 +120,26 @@
   <main class="page-wrapper" id="cv-content">
     <article class="cv-sheet">
       <!-- LEFT SIDEBAR (~1/3) -->
-      <aside class="cv-sidebar" aria-label="Profile &amp; Skills">
+      <aside
+        class="cv-sidebar"
+        aria-label="Profile and Technical Skills"
+        data-i18n-aria-label="sidebarAria"
+      >
         <!-- Upper Olive Header Block -->
         <div class="sidebar-hero">
           <div class="avatar-ring">
-            <!-- To use a portrait photo, add avatar.jpg to the repo root and uncomment the img tag below -->
-            <!-- <img src="./avatar.jpg" alt="Nguyen Minh Thang" class="avatar-photo" id="avatar-photo" /> -->
-            <div class="avatar-fallback visible" id="avatar-fallback" aria-label="Nguyen Minh Thang">
+            <img
+              src="./avatar.jpg"
+              alt="Nguyen Minh Thang"
+              data-i18n-alt="fullName"
+              width="124"
+              height="124"
+              decoding="async"
+              class="avatar-photo"
+              id="avatar-photo"
+              onerror="this.classList.add('hidden');var f=document.getElementById('avatar-fallback');if(f)f.classList.add('visible');"
+            />
+            <div class="avatar-fallback" id="avatar-fallback" aria-hidden="true">
               <span>NT</span>
             </div>
           </div>
@@ -114,7 +151,8 @@
         <!-- Lower Dark Forest Sidebar Body -->
         <div class="sidebar-body">
           <!-- Contact Information -->
-          <section class="sidebar-section" aria-label="Contact Information">
+          <section class="sidebar-section" aria-labelledby="heading-contact">
+            <h2 id="heading-contact" class="sr-only" data-i18n="contactHeading">Contact Information</h2>
             <ul class="contact-list">
               <li class="contact-row">
                 <span class="contact-icon" aria-hidden="true">
@@ -128,10 +166,11 @@
                   class="copy-chip no-print"
                   data-copy="0912494290"
                   aria-label="Copy phone number"
+                  data-i18n-aria-label="copyPhoneTitle"
                   data-i18n-title="copyPhoneTitle"
                   title="Copy phone number"
                 >
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
                     <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
                   </svg>
@@ -150,11 +189,12 @@
                   type="button"
                   class="copy-chip no-print"
                   data-copy="nguyenminhthangvn0987@gmail.com"
-                  aria-label="Copy email address"
+                  aria-label="Copy email"
+                  data-i18n-aria-label="copyEmailTitle"
                   data-i18n-title="copyEmailTitle"
                   title="Copy email"
                 >
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
                     <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
                   </svg>
@@ -183,22 +223,70 @@
             </ul>
           </section>
 
-          <!-- Career Objective / Summary -->
+          <!-- Career Objective / Summary (Pre-rendered in EN for zero-CLS & SEO) -->
           <section class="sidebar-section" aria-labelledby="heading-objective">
             <h2 id="heading-objective" class="sidebar-heading" data-i18n="summaryHeading">Career Objective</h2>
-            <p class="sidebar-summary" data-i18n="summaryBody"></p>
+            <p class="sidebar-summary" data-i18n="summaryBody">Backend-focused developer experienced in building Node.js/Express microservices, API gateways, real-time WebSocket/TCP relay services, and PostgreSQL/Redis backends with Docker Compose. Brings strong discipline in system integration, database reliability, and automated API/Unit/E2E testing in CI pipelines.</p>
           </section>
 
-          <!-- Core Skills with TopCV-style Progress Bars -->
+          <!-- Core Skills with TopCV-style Progress Bars (Pre-rendered in EN) -->
           <section class="sidebar-section" aria-labelledby="heading-skills">
             <h2 id="heading-skills" class="sidebar-heading" data-i18n="skillsHeading">Technical Skills</h2>
-            <div class="skill-bars" id="skill-bars-container"></div>
+            <div class="skill-bars" id="skill-bars-container">
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">Node.js / Express / JavaScript</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Node.js / Express / JavaScript">
+                  <div class="skill-bar-fill" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">PostgreSQL / PL/pgSQL / Redis</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="PostgreSQL / PL/pgSQL / Redis">
+                  <div class="skill-bar-fill" style="width: 82%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">REST API / Microservices / WS</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="REST API / Microservices / WS">
+                  <div class="skill-bar-fill" style="width: 82%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">Docker &amp; Docker Compose</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Docker &amp; Docker Compose">
+                  <div class="skill-bar-fill" style="width: 80%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">API, Unit &amp; E2E Testing (CI)</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="API, Unit &amp; E2E Testing (CI)">
+                  <div class="skill-bar-fill" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">Python / Odoo 20 ERP</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100" aria-label="Python / Odoo 20 ERP">
+                  <div class="skill-bar-fill" style="width: 76%"></div>
+                </div>
+              </div>
+            </div>
           </section>
 
-          <!-- Tech Keywords -->
+          <!-- Tech Keywords (Pre-rendered in EN) -->
           <section class="sidebar-section" aria-labelledby="heading-tools">
             <h2 id="heading-tools" class="sidebar-heading" data-i18n="toolsHeading">Protocols &amp; Tools</h2>
-            <div class="sidebar-chips" id="sidebar-chips-container"></div>
+            <div class="sidebar-chips" id="sidebar-chips-container">
+              <span class="sidebar-chip">API Gateway</span>
+              <span class="sidebar-chip">Rate Limiting</span>
+              <span class="sidebar-chip">OAuth 2.0 &amp; JWT</span>
+              <span class="sidebar-chip">Advisory Locks</span>
+              <span class="sidebar-chip">SQL Migrations</span>
+              <span class="sidebar-chip">TCP Tunneling</span>
+              <span class="sidebar-chip">DB Backup &amp; Restore</span>
+              <span class="sidebar-chip">ACL Audit</span>
+              <span class="sidebar-chip">SonarQube</span>
+              <span class="sidebar-chip">Git / GitHub</span>
+            </div>
           </section>
         </div>
       </aside>
@@ -226,7 +314,7 @@
           </div>
         </section>
 
-        <!-- Featured Projects -->
+        <!-- Featured Projects (Pre-rendered in EN for zero-CLS & SEO) -->
         <section class="main-section" aria-labelledby="heading-projects">
           <div class="main-heading-row">
             <span class="heading-badge" aria-hidden="true">
@@ -238,13 +326,158 @@
             <h2 id="heading-projects" class="main-heading" data-i18n="projectsHeading">Featured Projects</h2>
           </div>
 
-          <div class="projects-list" id="projects-container"></div>
+          <div class="projects-list" id="projects-container">
+            <article class="project-item">
+              <div class="project-header">
+                <div class="project-title-block">
+                  <h3 class="project-title">AESP — AI English Speaking &amp; Subscription Platform</h3>
+                  <div class="project-role-line">
+                    <span class="role-label">Backend Developer</span>
+                    <span class="scope-label">Multi-Service Architecture · Team of 2</span>
+                  </div>
+                </div>
+                <a class="repo-link" href="https://github.com/thangvn0987/xdoopBT" target="_blank" rel="noopener noreferrer" aria-label="GitHub: thangvn0987/xdoopBT">
+                  <span>thangvn0987/xdoopBT</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+              <p class="project-summary">Microservices backend powering personalized AI learning roadmaps, real-time pronunciation assessment, guided speaking sessions, and proration-based subscription billing.</p>
+              <ul class="project-bullets">
+                <li>Architected an Express <strong>API Gateway</strong> using <code>http-proxy-middleware</code>, CORS boundaries, and <code>express-rate-limit</code> to route and protect independent services (<code>auth-service</code>, <code>learner-service</code>, <code>pronunciation-assessment</code>, <code>ai-service</code>).</li>
+                <li>Implemented <strong>Google OAuth 2.0 &amp; JWT</strong> authentication, proration-based subscription upgrades, OpenAI-compatible conversation workflows, and Azure Speech pronunciation scoring with TTS caching.</li>
+                <li>Prevented duplicate lesson creation under concurrency using <strong>PostgreSQL 16 advisory locks</strong> and automated startup schema updates with an idempotent <code>db-migrator</code> container in <strong>Docker Compose</strong>.</li>
+              </ul>
+              <div class="project-stack">
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Express</span>
+                <span class="tech-pill">PostgreSQL 16</span>
+                <span class="tech-pill">PL/pgSQL</span>
+                <span class="tech-pill">Docker Compose</span>
+                <span class="tech-pill">Google OAuth 2.0</span>
+                <span class="tech-pill">JWT</span>
+                <span class="tech-pill">OpenAI API</span>
+                <span class="tech-pill">Azure Speech</span>
+              </div>
+            </article>
+
+            <article class="project-item">
+              <div class="project-header">
+                <div class="project-title-block">
+                  <h3 class="project-title">RemoteDesktop — Web Remote Desktop Platform</h3>
+                  <div class="project-role-line">
+                    <span class="role-label">Backend Developer</span>
+                    <span class="scope-label">Real-Time Systems · Team of 2</span>
+                  </div>
+                </div>
+                <a class="repo-link" href="https://github.com/thangvn0987/RemoteDesktopbBT" target="_blank" rel="noopener noreferrer" aria-label="GitHub: thangvn0987/RemoteDesktopbBT">
+                  <span>thangvn0987/RemoteDesktopbBT</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+              <p class="project-summary">Browser-based remote desktop control system pairing Node.js signaling and authentication microservices with a native C++ desktop helper agent.</p>
+              <ul class="project-bullets">
+                <li>Built <strong>signaling-service</strong> (Express + <code>ws</code>) to relay real-time screen frames and low-level control commands (<code>MOVE</code>, <code>CLICK</code>, <code>TYPE</code>, <code>KEY</code>, <code>SCROLL</code>, <code>CAPTURE</code>) between browser clients and host machines.</li>
+                <li>Designed an <strong>outbound TCP agent tunnel</strong> (<code>--agent</code> mode) allowing target hosts behind NAT/firewalls to connect outbound without port forwarding, secured by JWT (browser WS) and shared-secret token auth (C++ helper).</li>
+                <li>Implemented <strong>auth-service</strong> with Google OAuth 2.0, JWT, PostgreSQL, and Redis, containerized for multi-service deployment via Docker Compose.</li>
+              </ul>
+              <div class="project-stack">
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Express</span>
+                <span class="tech-pill">WebSocket (ws)</span>
+                <span class="tech-pill">TCP Tunneling</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">Redis</span>
+                <span class="tech-pill">JWT</span>
+                <span class="tech-pill">C++ Helper</span>
+                <span class="tech-pill">Docker</span>
+              </div>
+            </article>
+
+            <article class="project-item">
+              <div class="project-header">
+                <div class="project-title-block">
+                  <h3 class="project-title">UTH Canteen ERP — University Canteen Management</h3>
+                  <div class="project-role-line">
+                    <span class="role-label">Integration, Testing &amp; DevOps</span>
+                    <span class="scope-label">Enterprise ERP · Team Project</span>
+                  </div>
+                </div>
+                <a class="repo-link" href="https://github.com/ThinhNguyen2005/uth-canteen-erp" target="_blank" rel="noopener noreferrer" aria-label="GitHub: ThinhNguyen2005/uth-canteen-erp">
+                  <span>ThinhNguyen2005/uth-canteen-erp</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+              <p class="project-summary">End-to-end ERP system on Odoo 20.0 Community and PostgreSQL 16 covering Purchase, Inventory, POS Restaurant, Kitchen Display (KDS), and QR Online Meal Booking.</p>
+              <ul class="project-bullets">
+                <li>Integrated end-to-end cross-domain flows from <strong>Purchase → Inventory → POS → Online Meal Booking</strong> and aligned backend data contracts (e.g., computed <code>booked_count</code> synchronization).</li>
+                <li>Built automated integration &amp; inventory regression test suites and implemented <strong>Odoo 20 Dual-Mode ACL security audits</strong> to enforce role-based access controls.</li>
+                <li>Established PostgreSQL 16 <strong>database backup/restore procedures</strong>, Docker Compose operational packaging, and MVP release handover documentation.</li>
+              </ul>
+              <div class="project-stack">
+                <span class="tech-pill">Python 3.12</span>
+                <span class="tech-pill">Odoo 20 Community</span>
+                <span class="tech-pill">PostgreSQL 16</span>
+                <span class="tech-pill">Docker Compose</span>
+                <span class="tech-pill">Integration Testing</span>
+                <span class="tech-pill">ACL Audit</span>
+              </div>
+            </article>
+
+            <article class="project-item">
+              <div class="project-header">
+                <div class="project-title-block">
+                  <h3 class="project-title">NovaTicket — Multi-Platform Cinema Booking System</h3>
+                  <div class="project-role-line">
+                    <span class="role-label">QA / Automated Tester</span>
+                    <span class="scope-label">Multi-Service Monorepo · Team Project</span>
+                  </div>
+                </div>
+                <a class="repo-link" href="https://github.com/BinhLN1105/Nova-Cinema-Ticket-Booking" target="_blank" rel="noopener noreferrer" aria-label="GitHub: BinhLN1105/Nova-Cinema-Ticket-Booking">
+                  <span>BinhLN1105/Nova-Cinema-Ticket-Booking</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+              <p class="project-summary">Large-scale cinema ticketing ecosystem built with Java 21, Spring Boot 4, PostgreSQL 16 (pgvector), Redis 7, FastAPI AI Assistant, React, and Android.</p>
+              <ul class="project-bullets">
+                <li>Developed self-contained <strong>CI API test suites</strong>, <strong>dynamic pricing unit tests</strong>, and <strong>customer seat &amp; combo voucher E2E tests</strong> to validate backend business rules across releases.</li>
+                <li>Authored structured <strong>Boundary Value Analysis (BVA)</strong> test reports covering user registration, movie reviews, and ticket booking workflows.</li>
+                <li>Resolved static analysis issues in <strong>SonarQube</strong> and stabilized CI pipelines by removing fragile assertions and fixing UTF-8 encoding edge cases.</li>
+              </ul>
+              <div class="project-stack">
+                <span class="tech-pill">API Testing</span>
+                <span class="tech-pill">Unit &amp; E2E Testing</span>
+                <span class="tech-pill">CI/CD</span>
+                <span class="tech-pill">SonarQube</span>
+                <span class="tech-pill">Spring Boot (QA)</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">Redis</span>
+              </div>
+            </article>
+          </div>
         </section>
       </div>
     </article>
+  </main>
 
-    <!-- Subtle Screen-Only Footer -->
-    <footer class="site-footer no-print">
+  <!-- Subtle Screen-Only Footer (Outside <main> for valid contentinfo landmark) -->
+  <footer class="site-footer no-print">
+    <div class="site-footer-inner">
       <span data-i18n="footerNote">Built for recruiters · Print-ready 2-column A4 layout</span>
       <button type="button" id="share-link-btn" class="text-link-btn">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -253,11 +486,11 @@
         </svg>
         <span data-i18n="copyCvLink">Copy CV Link</span>
       </button>
-    </footer>
-  </main>
+    </div>
+  </footer>
 
   <!-- Toast Notification -->
-  <div id="toast" class="toast no-print" role="status" aria-live="polite"></div>
+  <div id="toast" class="toast no-print" role="status" aria-live="polite" aria-atomic="true"></div>
 
   <script src="./script.js"></script>
 </body>
